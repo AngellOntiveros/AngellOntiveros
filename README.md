@@ -44,7 +44,7 @@ angello = {
 - **Edge computing** con Raspberry Pi 4B + GPIO para conteo físico de vagonetas
 - **Dashboard web** con FastAPI + SSE + Chart.js — KPIs turno en tiempo real
 - **Infraestructura** 100% reproducible con Docker Compose + Nginx reverse proxy
-- **Auth** JWT + RBAC (roles: admin, producción, CSM)
+- **Auth** JWT + RBAC (roles: admin, producción, CCM)
 
 `FastAPI` `MySQL` `Docker` `Nginx` `WireGuard` `Redis` `Bootstrap 5` `Raspberry Pi`
 
